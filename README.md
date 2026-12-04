@@ -1,11 +1,18 @@
-#  Cloud Honeypot – Real-Time Attack Detection
+<div align="center">
+  
+  #  Cloud Honeypot – Real-Time Attack Detection
+
+</div>
 
 <div align="center">
 
-![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![Elastic](https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge\&logo=elastic\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge\&logo=docker\&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Cowrie](https://img.shields.io/badge/Cowrie-8E44AD?style=for-the-badge&logo=openssh&logoColor=white)
+![OpenCanary](https://img.shields.io/badge/OpenCanary-E67E22?style=for-the-badge&logo=hackerone&logoColor=white)
+![Filebeat](https://img.shields.io/badge/Filebeat-00BFB3?style=for-the-badge&logo=elastic&logoColor=white)
+![Logstash](https://img.shields.io/badge/Logstash-FEC514?style=for-the-badge&logo=logstash&logoColor=black)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Kibana](https://img.shields.io/badge/Kibana-E8478B?style=for-the-badge&logo=kibana&logoColor=white)
 
 > Deployment of a cloud honeypot on AWS to capture and analyze real-world cyberattacks in real time.
 
